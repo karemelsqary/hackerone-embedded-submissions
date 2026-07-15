@@ -1,0 +1,1 @@
+sources/*.log, status_cache.json, urlscan_*, __pycache__ excluded
